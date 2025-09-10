@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course Registration Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Saylani_Welfare_International_Trust_logo.png" alt="Saylani" />
+        </div>
+        <h1>Course Registration Form</h1>
+        <p class="breadcrumbs">Services • Education • Registration</p>
+
+        <nav class="tabs">
+            <button class="tab active" type="button">New Application</button>
+            <button class="tab" type="button">Admin Login</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <form id="registrationForm" novalidate>
+            <div class="grid two">
+                <div class="field">
+                    <label for="city">City</label>
+                    <select id="city" name="city" required>
+                        <option value="">Select city</option>
+                        <option>Karachi</option>
+                        <option>Lahore</option>
+                        <option>Islamabad</option>
+                        <option>Hyderabad</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="course">Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select course</option>
+                        <option>Web & Mobile App</option>
+                        <option>AI & Chatbots</option>
+                        <option>Graphic Design</option>
+                        <option>CCO</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="fullName">Full Name</label>
+                    <input id="fullName" name="fullName" type="text" placeholder="Muhammad Fuzail Ahmed" required />
+                </div>
+                <div class="field">
+                    <label for="fatherName">Father Name</label>
+                    <input id="fatherName" name="fatherName" type="text" placeholder="Muhammad Afsar" required />
+                </div>
+
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="fuzail@gmail.com" required />
+                </div>
+                <div class="field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="0300 1234567" required />
+                </div>
+
+                <div class="field">
+                    <label for="cnic">CNIC</label>
+                    <input id="cnic" name="cnic" type="text" inputmode="numeric" placeholder="01234-5678910-9" maxlength="15" required />
+                </div>
+                <div class="field">
+                    <label for="fcnic">Father CNIC</label>
+                    <input id="fcnic" name="fcnic" type="text" inputmode="numeric" placeholder="01234-5678910-9" maxlength="15" />
+                </div>
+
+                <div class="field">
+                    <label for="dob">Date of Birth</label>
+                    <input id="dob" name="dob" type="date" required />
+                </div>
+                <div class="field">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="field span-2">
+                    <label for="address">Address</label>
+                    <input id="address" name="address" type="text" placeholder="A-07 block area" required />
+                </div>
+
+                <div class="field">
+                    <label for="qualification">Last Qualification</label>
+                    <select id="qualification" name="qualification" required>
+                        <option value="">Select last qualification</option>
+                        <option>Matric</option>
+                        <option>Intermediate</option>
+                        <option>Bachelor</option>
+                        <option>Master</option>
+                    </select>
+                </div>
+
+                <div class="field upload">
+                    <label>Picture</label>
+                    <div class="uploader">
+                        <input type="file" id="photo" name="photo" accept="image/*" />
+                        <label for="photo" class="upload-btn">+Upload</label>
+                        <div class="upload-note">
+                            <p>With white or blue background</p>
+                            <p>File size must be less than 500KB</p>
+                            <p>File type: jpg, jpeg, png</p>
+                            <p>Upload your recent passport size picture</p>
+                            <p>Your face should be clearly visible without any glasses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <ol class="declarations">
+                <li>I hereby, solemnly declare that the data and facts mentioned herein are true and correct to the best of my knowledge. Further, I will abide by all the established and future regulations and policies of SWIT.</li>
+                <li>I hereby accept the responsibilities of good conduct and guarantee that I will not be involved in any other activity, political or ethical, but learning during my stay in the program.</li>
+                <li>Defiance will render my admission canceled at any point in time.</li>
+                <li>Upon completion, of the course, I will complete the required project by SWIT.</li>
+            </ol>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary">Submit</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+
+    <!-- Dialogflow Messenger -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+      intent="WELCOME"
+      chat-title="Portfolios"
+      agent-id="ffd1d177-24f1-4bfa-8cf2-1fa03b498c31"
+      language-code="en">
+    </df-messenger>
+</body>
+</html>
+
+
